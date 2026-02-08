@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ MHS E-commerce Store
 
 A premium, modern e-commerce platform for selling T-shirts with a stunning dark theme and glassmorphism design.
@@ -255,3 +256,6 @@ For support, email your-email@example.com or open an issue on GitHub.
 ---
 
 **Made with ❤️ and ☕ by MHS Team**
+=======
+# T-shirt-E-coomerce-project
+>>>>>>> a75db0b7e8b53eb1387588967da54d43f8fa9fed
